@@ -4,8 +4,7 @@
 
 [![Hackathon](https://img.shields.io/badge/Hackathon-Google%20AI%20Agents-blue)](https://www.kaggle.com/competitions/5-day-gen-ai-intensive-course-capstone-competition)
 [![Track](https://img.shields.io/badge/Track-Agents%20for%20Good-green)](https://www.kaggle.com/competitions/5-day-gen-ai-intensive-course-capstone-competition)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-blue?logo=kaggle)](https://www.kaggle.com/code/naazimsnh02/policy-solution-creator)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Space-yellow?logo=huggingface)](https://huggingface.co/spaces/naazimsnh02/policy-solution-creator)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-blue?logo=kaggle)](https://www.kaggle.com/code/naazimhussain/policy-solution-creator)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![Google ADK](https://img.shields.io/badge/Google%20ADK-1.18.0-orange)](https://github.com/google/adk-python)
 
@@ -401,6 +400,7 @@ Thank you to:
 - Email: naazimsnh02@gmail.com
 - LinkedIn: [Syed Naazim Hussain](https://www.linkedin.com/in/syed-naazim-hussain-n-46b90b59/)
 
-**Project Link**: [https://github.com/naazimsnh02/policy-solution-creator](https://github.com/naazimsnh02/policy-solution-creator)
+**Project Link**: [https://github.com/Naazimsnh02/policy_solution_creator](https://github.com/Naazimsnh02/policy_solution_creator)  
+
 
 ---
